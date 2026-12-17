@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.png" alt="Bodan Bojkovski - Full-Stack Developer" width="100%">
+</p>
+
 # Hi, I'm Bodan Bojkovski 👋
 
 ### Full-Stack Developer | React.js · Node.js · Express.js · PostgreSQL
